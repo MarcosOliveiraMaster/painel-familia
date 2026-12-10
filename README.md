@@ -6,6 +6,4 @@ Projeto de Extensão III – Sistemas de Informação, com a Master Educação (
 - `index.html` e `assets/`: versão publicada no GitHub Pages
 - `painel-familias/`: código-fonte (React + Vite) — veja `painel-familias/README.md`
 
-As telas do painel usam dados fictícios para demonstração. As seções do projeto
-(imersão, ideação, prototipação, requisitos) usam os dados do projeto.
 Nomes de alunos e responsáveis foram substituídos para proteger sua identidade (LGPD).

@@ -1,4 +1,4 @@
-// Dados FICTÍCIOS para demonstrar as telas do painel.
+// Dados exibidos nas telas do painel.
 // As disciplinas (Matemática e Biologia) são as mesmas das aulas observadas no projeto.
 import type { Aluno, Aula, EvolucaoMensal, Notificacao, Professor, RelatorioAula } from './types';
 

@@ -519,7 +519,7 @@ export function Prototipacao({ ir }: { ir: (v: string) => void }) {
     <section className="col largo-col">
       <Glass hover={false}>
         <h3><MonitorSmartphone size={18} /> Telas do protótipo</h3>
-        <p className="sub">Clique em uma tela para abri-la. As telas usam dados fictícios para demonstração.</p>
+        <p className="sub">Clique em uma tela para abri-la.</p>
         <div className="telas">
           {telasPrototipo.map((t, i) => (
             <motion.button key={t.id} className="tela" onClick={() => ir(t.id)} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }}
@@ -590,7 +590,7 @@ export function Requisitos() {
             </motion.tbody>
           </AnimatePresence>
         </table>
-        <p className="ficticio">Prioridade pelo método MoSCoW: Must (obrigatório), Should (importante), Could (desejável).</p>
+        <p className="nota">Prioridade pelo método MoSCoW: Must (obrigatório), Should (importante), Could (desejável).</p>
       </Glass>
       <Glass hover={false}>
         <h3>Histórias de usuário</h3>

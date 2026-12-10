@@ -1,7 +1,6 @@
 # Painel da Família — código-fonte
 
 Protótipo de um painel web para as famílias acompanharem a evolução do aluno entre as aulas.
-Os dados são fictícios.
 
 ## Proposta
 
@@ -36,7 +35,8 @@ Copie o conteúdo de `dist/` (o `index.html` e a pasta `assets/`) para a raiz do
 
 - `src/App.tsx` — layout, menu e telas do painel da família
 - `src/Projeto.tsx` — resumo semanal e telas do projeto (imersão, ideação, prototipação, requisitos)
-- `src/data.ts`, `src/projeto.ts` — dados fictícios
+- `src/data.ts` — dados das telas do painel
+- `src/projeto.ts` — dados do projeto
 - `src/types.ts` — modelo de dados
 - `src/ui.tsx` — cartões de vidro e peças animadas
 - `src/rb/` — componentes da React Bits

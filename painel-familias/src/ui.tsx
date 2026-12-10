@@ -67,9 +67,6 @@ export function Nivel({ valor }: { valor: NivelCompreensao }) {
   );
 }
 
-export const Ficticio = () => (
-  <motion.p className="ficticio" variants={item}>Dados fictícios, criados para demonstrar o protótipo.</motion.p>
-);
 
 /** Tag de status com pequeno "pop" de entrada. */
 export function Tag({ cls, children }: { cls: string; children: ReactNode }) {

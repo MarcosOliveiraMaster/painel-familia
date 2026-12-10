@@ -1,7 +1,4 @@
-// Dados do projeto de extensão.
-// - resumoSemanal: FICTÍCIO (demonstração das telas do painel).
-// - Todo o resto: dados reais do projeto (Relatório Final). Onde não houve medição,
-//   mostramos só a meta, sem resultado. Nomes de alunos e responsáveis são pseudônimos (LGPD).
+// Dados do projeto de extensão. Nomes de alunos e responsáveis são pseudônimos (LGPD).
 import type { Entidade, Formato, Requisito, ResumoSemanal } from './types';
 
 export const resumoSemanal: ResumoSemanal = {

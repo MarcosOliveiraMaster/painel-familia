@@ -244,7 +244,6 @@ export default function App() {
                 </motion.span>
               ) : (
                 <motion.div className="resp" initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }}>
-                  <span className="demo-faixa">Demonstração com dados fictícios</span>
                   <motion.span className="avatar" whileHover={{ scale: 1.12, rotate: 8 }}>RA</motion.span>
                 </motion.div>
               )}
