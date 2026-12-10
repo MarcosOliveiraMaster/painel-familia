@@ -6,7 +6,7 @@ export const aluno: Aluno = {
   id: 'a1',
   nome: 'Lucas Andrade',
   serie: '9º ano – Ensino Fundamental',
-  escola: 'Colégio Exemplo',
+  escola: 'Ensino regular',
   responsavelId: 'r1',
 };
 

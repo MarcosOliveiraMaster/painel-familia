@@ -139,7 +139,7 @@ function Modal({ aberto, fechar }: { aberto: boolean; fechar: () => void }) {
                     <CheckCircle2 size={56} color="#f97316" />
                   </motion.span>
                   <h3>Pedido registrado</h3>
-                  <p className="sub">O professor recebe o pedido e confirma o novo horário pelo WhatsApp. (Simulação)</p>
+                  <p className="sub">O professor recebe o pedido e confirma o novo horário pelo WhatsApp.</p>
                 </motion.div>
               ) : (
                 <motion.form key="f" exit={{ opacity: 0, x: -30 }} onSubmit={(e) => { e.preventDefault(); setEnviado(true); }}>
