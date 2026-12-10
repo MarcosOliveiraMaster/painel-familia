@@ -146,7 +146,7 @@ function Modal({ aberto, fechar }: { aberto: boolean; fechar: () => void }) {
                   <h3>Solicitar reagendamento</h3>
                   <label>Aula<select>{aulas.filter((a) => a.status === 'agendada').map((a) => <option key={a.id}>{a.disciplina} · {fmtData(a.data)}</option>)}</select></label>
                   <label>Melhor período<select><option>Tarde (14h–18h)</option><option>Noite (18h–21h)</option><option>Sábado de manhã</option></select></label>
-                  <label>Motivo (opcional)<textarea rows={3} placeholder="Ex.: consulta médica" /></label>
+                  <label>Motivo (opcional)<textarea rows={3} /></label>
                   <button className="btn" type="submit">Enviar pedido</button>
                 </motion.form>
               )}

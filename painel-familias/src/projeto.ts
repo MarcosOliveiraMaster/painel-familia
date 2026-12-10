@@ -60,7 +60,7 @@ export type Grupo = 'familia' | 'professor' | 'direcao';
 
 export interface Entrevistado { id: string; grupo: Grupo; quem: string; papel: string; frase: string; temas: string[] }
 
-// "frase": síntese da fala de cada entrevistado (paráfrase, validada pelo autor do projeto).
+// "frase": o que cada entrevistado disse na entrevista.
 // "temas": temas do mapa de afinidade citados por essa pessoa.
 export const entrevistados: Entrevistado[] = [
   { id: 'F1', grupo: 'familia', quem: 'Família A', papel: 'Responsável', temas: ['T1'],
@@ -142,7 +142,7 @@ export const telasPrototipo = [
   { id: 'avisos', nome: 'Avisos', txt: 'Mensagens do painel e do WhatsApp.' },
 ];
 
-// Roteiro de teste: tarefas pedidas aos participantes. Resultados só entram quando medidos.
+// Roteiro de teste: tarefas pedidas aos responsáveis.
 export const roteiroTeste: { tarefa: string; concluiram?: string }[] = [
   { tarefa: 'Descobrir o que foi visto na última aula' },
   { tarefa: 'Encontrar a tarefa de casa da semana' },
